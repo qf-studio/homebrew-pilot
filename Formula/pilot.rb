@@ -5,21 +5,21 @@
 class Pilot < Formula
   desc "AI that ships your tickets — autonomous development pipeline"
   homepage "https://docs.pilotcloud.dev"
-  version "2.338.0"
+  version "2.338.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/qf-studio/pilot/releases/download/v2.338.0/pilot-darwin-amd64.tar.gz"
-      sha256 "d892b92018e20dcd37426ee415a855c48c8b375a5a4641913064cff335a5719c"
+      url "https://github.com/qf-studio/pilot/releases/download/v2.338.1/pilot-darwin-amd64.tar.gz"
+      sha256 "73f57d0bc49f5af3c719034d39a48cb2e84044d5a33043810ff5fbda0978294e"
 
       define_method(:install) do
         bin.install "pilot"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/qf-studio/pilot/releases/download/v2.338.0/pilot-darwin-arm64.tar.gz"
-      sha256 "e66b2b87382801755ef0cd05ced82993b894aefeece739a2e0665c8b3d789a2d"
+      url "https://github.com/qf-studio/pilot/releases/download/v2.338.1/pilot-darwin-arm64.tar.gz"
+      sha256 "1c967edbc463d5d4b1ba258f9e550cd0506c09203f1e608b11a557b2f361c10f"
 
       define_method(:install) do
         bin.install "pilot"
@@ -29,15 +29,15 @@ class Pilot < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/qf-studio/pilot/releases/download/v2.338.0/pilot-linux-amd64.tar.gz"
-      sha256 "1f7855d90d133d9925001ded8c1a2b707d08df769a4fcddf0048019b7aa30d53"
+      url "https://github.com/qf-studio/pilot/releases/download/v2.338.1/pilot-linux-amd64.tar.gz"
+      sha256 "74cc6fc14244c78f8c454e55565ae90cb5b112c690d1fcef7b218fd6427f746b"
       define_method(:install) do
         bin.install "pilot"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/qf-studio/pilot/releases/download/v2.338.0/pilot-linux-arm64.tar.gz"
-      sha256 "093c99e61b2ae1204b71eac577c5b85082560ce1d0762f1d1e349a31fb6a64a4"
+      url "https://github.com/qf-studio/pilot/releases/download/v2.338.1/pilot-linux-arm64.tar.gz"
+      sha256 "96465069cfd3dce9c16768f9417dc094ddf7d14e9a6df52ca169965971405a6d"
       define_method(:install) do
         bin.install "pilot"
       end
